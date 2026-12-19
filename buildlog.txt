@@ -1,0 +1,151 @@
+22:52:58.049 进入页面：pages/engine/engine
+22:52:58.049 [tui-render-uasm][harmony] bind id=engine1 handle=1  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:807
+22:52:58.049 [tui-skia-canvas] displaySync frame#1 ts=636232005931859  at uni_modules/tui-render-uasm/utssdk/app-harmony/native.ets:681
+22:52:58.049 [tui-render-uasm][harmony] frame tick#1 ts=636232005.931859 poll=true mom=false  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:579
+22:52:58.096 [tui-render-uasm][harmony] ready vw=345.3333435058594 vh=631.6666870117188  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:696
+22:52:58.502 [tui-render-uasm][harmony] setGestureEnabled=true  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:980
+22:52:58.518 [tui-render-uasm][harmony] drain=[{"t":1,"e":1}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:52:58.518 [tui-render-uasm][harmony] tile 后台失败 t=1 json=[{"t":1,"e":1}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:422
+22:52:58.518 [engine] ready vw=345.3333435058594 vh=631.6666870117188 contentH=1019998 at pages/engine/engine.uvue:69
+22:52:58.518 [tui-skia-canvas] displaySync frame#2 ts=636232028071057  at uni_modules/tui-render-uasm/utssdk/app-harmony/native.ets:681
+22:52:58.518 [tui-render-uasm][harmony] frame tick#2 ts=636232028.071057 poll=true mom=false  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:579
+22:52:58.518 [tui-render-uasm][harmony] ready vw=345.3333435058594 vh=631.6666870117188  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:696
+22:52:58.533 [tui-skia-canvas] displaySync frame#3 ts=636232498866481  at uni_modules/tui-render-uasm/utssdk/app-harmony/native.ets:681
+22:52:58.533 [tui-render-uasm][harmony] frame tick#3 ts=636232498.866481 poll=false mom=false  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:579
+22:52:58.533 [tui-render-uasm][harmony] drain=[{"t":2,"h":1.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:52:58.596 [tui-render-uasm][harmony] drain=[{"t":3,"h":2.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:52:58.596 [tui-render-uasm][harmony] drain=[{"t":4,"h":3.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:01.089 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=17.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:01.135 [tui-render-uasm][harmony] pan#2 gap=18.0ms compose=14.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:01.135 [tui-render-uasm][harmony] pan#3 gap=15.0ms compose=15.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:01.135 [tui-render-uasm][harmony] pan#4 gap=16.0ms compose=14.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:01.198 [tui-render-uasm][harmony] pan#5 gap=15.0ms compose=14.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:01.260 [tui-render-uasm][harmony] slowCompose: total=50ms drain=0ms loop=47ms flush=3ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:01.260 [tui-render-uasm][harmony] pan#6 gap=16.0ms compose=50.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:01.260 [tui-render-uasm][harmony] pan#7 gap=53.0ms compose=15.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:01.307 [tui-render-uasm][harmony] pan#8 gap=16.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:01.307 [tui-render-uasm][harmony] slowCompose: total=51ms drain=0ms loop=47ms flush=4ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:01.354 [tui-render-uasm][harmony] slowCompose: total=50ms drain=0ms loop=47ms flush=3ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:01.401 [tui-render-uasm][harmony] slowCompose: total=50ms drain=0ms loop=47ms flush=3ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:01.463 [tui-render-uasm][harmony] slowCompose: total=51ms drain=0ms loop=47ms flush=4ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:01.494 [tui-render-uasm][harmony] slowCompose: total=51ms drain=0ms loop=47ms flush=4ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:01.541 [tui-render-uasm][harmony] slowCompose: total=50ms drain=0ms loop=46ms flush=4ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:01.588 [tui-render-uasm][harmony] slowCompose: total=51ms drain=0ms loop=47ms flush=4ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:01.651 [tui-render-uasm][harmony] slowCompose: total=50ms drain=0ms loop=47ms flush=3ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:01.714 [tui-render-uasm][harmony] slowCompose: total=51ms drain=0ms loop=47ms flush=4ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:01.776 [tui-render-uasm][harmony] slowCompose: total=51ms drain=0ms loop=47ms flush=4ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:01.823 [tui-render-uasm][harmony] slowCompose: total=51ms drain=0ms loop=47ms flush=4ms tiles=3  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:525
+22:53:04.978 [tui-render-uasm][harmony] pan end dy=291.5833333333333 vy=0 start=0 scrollY=291.5833333333333  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:05.104 [tui-render-uasm][harmony] drain=[{"t":5,"h":4.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:05.620 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:05.682 [tui-render-uasm][harmony] pan#2 gap=56.0ms compose=52.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:05.745 [tui-render-uasm][harmony] pan#3 gap=54.0ms compose=15.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:05.807 [tui-render-uasm][harmony] pan#4 gap=16.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:05.807 [tui-render-uasm][harmony] pan#5 gap=53.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:05.854 [tui-render-uasm][harmony] pan#6 gap=53.0ms compose=50.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:05.932 [tui-render-uasm][harmony] pan#7 gap=55.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:05.995 [tui-render-uasm][harmony] pan#8 gap=53.0ms compose=52.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:07.383 [tui-render-uasm][harmony] pan end dy=224.625 vy=-541.6666666666666 start=291.5833333333333 scrollY=516.2083333333333  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:07.430 [tui-render-uasm][harmony] drain=[{"t":6,"h":5.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:07.742 [tui-render-uasm][harmony] perf: ticks=15 avgDt=689.6ms avgCompose=35.0ms maxCompose=52.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:07.805 [tui-render-uasm][harmony] drain=[{"t":7,"h":6.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:08.426 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=50.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:08.520 [tui-render-uasm][harmony] pan#2 gap=52.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:08.567 [tui-render-uasm][harmony] pan#3 gap=53.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:08.644 [tui-render-uasm][harmony] pan#4 gap=53.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:08.644 [tui-render-uasm][harmony] pan#5 gap=54.0ms compose=50.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:08.692 [tui-render-uasm][harmony] pan#6 gap=52.0ms compose=45.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:08.739 [tui-render-uasm][harmony] pan#7 gap=47.0ms compose=40.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:08.801 [tui-render-uasm][harmony] pan#8 gap=42.0ms compose=39.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:10.711 [tui-render-uasm][harmony] pan end dy=533.4166666666666 vy=0 start=809.1938221758461 scrollY=1342.6104888425127  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:10.772 [tui-render-uasm][harmony] drain=[{"t":8,"h":7.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:10.836 [tui-render-uasm][harmony] drain=[{"t":9,"h":8.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:10.882 [tui-render-uasm][harmony] perf: ticks=30 avgDt=106.1ms avgCompose=23.9ms maxCompose=55.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:12.224 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=57.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:12.302 [tui-render-uasm][harmony] pan#2 gap=59.0ms compose=52.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:12.333 [tui-render-uasm][harmony] pan#3 gap=53.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:12.396 [tui-render-uasm][harmony] pan#4 gap=53.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:12.457 [tui-render-uasm][harmony] pan#5 gap=53.0ms compose=47.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:12.489 [tui-render-uasm][harmony] pan#6 gap=49.0ms compose=32.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:12.504 [tui-render-uasm][harmony] pan end dy=337.70833333333337 vy=-2580.792682926829 start=1342.6104888425127 scrollY=1680.318822175846  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:12.504 [tui-render-uasm][harmony] drain=[{"t":10,"h":9.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:12.567 [tui-render-uasm][harmony] drain=[{"t":11,"h":10.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:12.614 [tui-render-uasm][harmony] drain=[{"t":12,"h":11.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:12.692 [tui-render-uasm][harmony] drain=[{"t":13,"h":12.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:12.817 [tui-render-uasm][harmony] drain=[{"t":14,"h":13.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:13.037 [tui-render-uasm][harmony] drain=[{"t":15,"h":14.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:13.272 [tui-render-uasm][harmony] perf: ticks=45 avgDt=18.4ms avgCompose=15.9ms maxCompose=54.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:13.319 [tui-render-uasm][harmony] drain=[{"t":16,"h":15.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:13.819 [tui-render-uasm][harmony] drain=[{"t":17,"h":16.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:14.080 [tui-render-uasm][harmony] perf: ticks=60 avgDt=13.1ms avgCompose=12.8ms maxCompose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:14.580 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:14.627 [tui-render-uasm][harmony] pan#2 gap=53.0ms compose=50.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:14.673 [tui-render-uasm][harmony] pan#3 gap=52.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:14.673 [tui-render-uasm][harmony] pan#4 gap=53.0ms compose=33.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:14.673 [tui-render-uasm][harmony] pan end dy=365 vy=-3981.1046511627906 start=3360.5579107049243 scrollY=3725.5579107049243  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:14.736 [tui-render-uasm][harmony] drain=[{"t":18,"h":17.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:14.799 [tui-render-uasm][harmony] drain=[{"t":19,"h":18.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:14.799 [tui-render-uasm][harmony] drain=[{"t":20,"h":19.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:14.861 [tui-render-uasm][harmony] drain=[{"t":21,"h":20.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:15.033 [tui-render-uasm][harmony] drain=[{"t":22,"h":21.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:15.081 [tui-render-uasm][harmony] perf: ticks=75 avgDt=12.6ms avgCompose=9.4ms maxCompose=55.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:15.128 [tui-render-uasm][harmony] drain=[{"t":23,"h":22.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:15.284 [tui-render-uasm][harmony] drain=[{"t":24,"h":23.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:15.565 [tui-render-uasm][harmony] drain=[{"t":25,"h":24.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:15.940 [tui-render-uasm][harmony] perf: ticks=90 avgDt=8.7ms avgCompose=8.4ms maxCompose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:16.019 [tui-render-uasm][harmony] drain=[{"t":26,"h":25.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:16.749 [tui-render-uasm][harmony] perf: ticks=105 avgDt=7.8ms avgCompose=7.3ms maxCompose=55.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:17.485 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=50.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:17.594 [tui-render-uasm][harmony] pan#2 gap=53.0ms compose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:17.594 [tui-render-uasm][harmony] pan#3 gap=55.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:17.673 [tui-render-uasm][harmony] pan#4 gap=53.0ms compose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:17.673 [tui-render-uasm][harmony] pan end dy=-254.08333333333331 vy=1976.6355140186915 start=5737.51877444975 scrollY=5483.435441116417  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:17.813 [tui-render-uasm][harmony] perf: ticks=120 avgDt=8.4ms avgCompose=6.3ms maxCompose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:18.607 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:18.685 [tui-render-uasm][harmony] pan#2 gap=54.0ms compose=50.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:18.763 [tui-render-uasm][harmony] pan#3 gap=52.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:18.763 [tui-render-uasm][harmony] pan#4 gap=54.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:18.810 [tui-render-uasm][harmony] pan#5 gap=52.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:18.841 [tui-render-uasm][harmony] pan#6 gap=53.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:18.919 [tui-render-uasm][harmony] pan#7 gap=54.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:18.966 [tui-render-uasm][harmony] pan#8 gap=53.0ms compose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:18.966 [tui-render-uasm][harmony] pan end dy=0.75 vy=0 start=4478.20969529586 scrollY=4478.95969529586  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:19.212 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=57.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:19.337 [tui-render-uasm][harmony] pan#2 gap=60.0ms compose=52.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:19.337 [tui-render-uasm][harmony] pan#3 gap=54.0ms compose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:19.337 [tui-render-uasm][harmony] pan end dy=-235.58333333333334 vy=2181.3271604938273 start=4478.95969529586 scrollY=4243.376361962527  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:19.462 [tui-render-uasm][harmony] perf: ticks=135 avgDt=11.8ms avgCompose=5.7ms maxCompose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:20.292 [tui-render-uasm][harmony] perf: ticks=150 avgDt=5.2ms avgCompose=5.1ms maxCompose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:21.137 [tui-render-uasm][harmony] perf: ticks=165 avgDt=4.9ms avgCompose=4.7ms maxCompose=55.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:21.918 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:21.996 [tui-render-uasm][harmony] pan#2 gap=54.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:22.059 [tui-render-uasm][harmony] pan#3 gap=53.0ms compose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:22.059 [tui-render-uasm][harmony] pan end dy=-260.33333333333337 vy=2193.5358255451715 start=2787.460330278401 scrollY=2527.1269969450677  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:22.195 [tui-render-uasm][harmony] perf: ticks=180 avgDt=5.3ms avgCompose=4.3ms maxCompose=55.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:22.992 [tui-render-uasm][harmony] perf: ticks=195 avgDt=4.0ms avgCompose=3.9ms maxCompose=55.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:23.207 [tui-render-uasm][harmony] drain=[{"t":27,"h":26.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:23.816 [tui-render-uasm][harmony] perf: ticks=210 avgDt=3.7ms avgCompose=3.6ms maxCompose=55.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:24.312 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:24.359 [tui-render-uasm][harmony] pan#2 gap=53.0ms compose=50.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:24.452 [tui-render-uasm][harmony] pan#3 gap=52.0ms compose=33.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:24.452 [tui-render-uasm][harmony] pan end dy=-313.16666666666663 vy=2923.9341085271317 start=1081.6701856831235 scrollY=768.5035190164568  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:24.483 [tui-render-uasm][harmony] drain=[{"t":28,"h":27.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:24.483 [tui-render-uasm][harmony] drain=[{"t":29,"h":28.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:24.530 [tui-render-uasm][harmony] drain=[{"t":30,"h":29.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:24.593 [tui-render-uasm][harmony] drain=[{"t":31,"h":30.000000}]  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:409
+22:53:24.702 [tui-render-uasm][harmony] perf: ticks=225 avgDt=3.9ms avgCompose=3.0ms maxCompose=54.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:25.574 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=17.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:25.636 [tui-render-uasm][harmony] pan#2 gap=18.0ms compose=14.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:25.636 [tui-render-uasm][harmony] pan#3 gap=15.0ms compose=14.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:25.699 [tui-render-uasm][harmony] pan#4 gap=16.0ms compose=50.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:25.776 [tui-render-uasm][harmony] pan#5 gap=52.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:25.776 [tui-render-uasm][harmony] pan#6 gap=53.0ms compose=54.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:25.776 [tui-render-uasm][harmony] pan end dy=357.625 vy=-3097.222222222222 start=0 scrollY=357.625  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:26.607 [tui-render-uasm][harmony] perf: ticks=240 avgDt=3.7ms avgCompose=3.2ms maxCompose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:27.321 [tui-render-uasm][harmony] pan#1 gap=0.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:27.384 [tui-render-uasm][harmony] pan#2 gap=53.0ms compose=51.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:27.461 [tui-render-uasm][harmony] pan#3 gap=53.0ms compose=53.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:764
+22:53:27.461 [tui-render-uasm][harmony] pan end dy=314.45833333333326 vy=-1941.5887850467286 start=2201.218161679633 scrollY=2515.6764950129664  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:769
+22:53:27.603 [tui-render-uasm][harmony] perf: ticks=255 avgDt=3.7ms avgCompose=3.0ms maxCompose=56.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:28.434 [tui-render-uasm][harmony] perf: ticks=270 avgDt=2.9ms avgCompose=2.8ms maxCompose=54.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
+22:53:29.266 [tui-render-uasm][harmony] perf: ticks=285 avgDt=2.7ms avgCompose=2.7ms maxCompose=52.0ms  at uni_modules/tui-render-uasm/utssdk/app-harmony/index.uts:637
