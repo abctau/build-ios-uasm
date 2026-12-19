@@ -72,7 +72,7 @@
 		"build:tui-yoga:all:wasm": "npm run build:tui-yoga:wasm:release && npm run pack:tui-yoga:wasm:release"
 	},
 	"dependencies": {
-		"@dcloudio/uni-gyp": "^1.0.1",
+		"@dcloudio/uni-gyp": "^1.2.0",
 		"node-addon-api": "^8.9.1"
 	}
 }
