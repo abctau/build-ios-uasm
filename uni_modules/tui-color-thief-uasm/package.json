@@ -1,7 +1,7 @@
 {
 	"id": "tui-color-thief-uasm",
 	"displayName": "tui-color-thief-uasm 图片主色提取",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "UASM 图片主色/调色板提取插件，纯C++实现",
 	"keywords": [
 		"color-thief",

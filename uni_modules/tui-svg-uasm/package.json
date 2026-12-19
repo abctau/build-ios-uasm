@@ -1,7 +1,7 @@
 {
 	"id": "tui-svg-uasm",
 	"displayName": "tui-svg-uasm",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "UASM SVG 渲染插件：SVG 转 PNG 光栅化，纯C++实现",
 	"keywords": [
 		"image",

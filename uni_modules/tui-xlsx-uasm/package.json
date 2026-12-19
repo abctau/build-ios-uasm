@@ -1,7 +1,7 @@
 {
 	"id": "tui-xlsx-uasm",
 	"displayName": "tui-xlsx-uasm",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"description": "UASM xlsx 插件：多 sheet Excel 读写，纯C++实现",
 	"keywords": [
 		"xlsx",

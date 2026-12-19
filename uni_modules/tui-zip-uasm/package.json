@@ -1,7 +1,7 @@
 {
 	"id": "tui-zip-uasm",
 	"displayName": "tui-zip-uasm 压缩解压",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "UASM ZIP 打包解压/gzip 压缩插件，纯C++实现",
 	"keywords": [
 		"zip",

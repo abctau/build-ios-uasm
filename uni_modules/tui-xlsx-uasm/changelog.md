@@ -1,3 +1,5 @@
+## 0.0.2 (2026-12-19)
+- 升级 @dcloudio/uni-gyp 至 1.2.0 并重新编译原生库
 ## 0.0.1 (2026-10-03)
 - 首次发布：多 sheet xlsx 读写
 - writeXlsx：字符串/数字/布尔/空值，inlineStr 无 sharedStrings

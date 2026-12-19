@@ -1,7 +1,7 @@
 {
 	"id": "tui-image-uasm",
 	"displayName": "tui-image-uasm 图片处理",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "UASM 图片处理插件：缩放/裁剪/旋转/格式转换，纯C++实现",
 	"keywords": [
 		"image",
